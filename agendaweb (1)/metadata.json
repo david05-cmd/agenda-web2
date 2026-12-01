@@ -1,6 +1,0 @@
-{
-  "name": "AgendaWeb",
-  "description": "Aplicación web de agenda personal que guarda, edita, busca, exporta e importa eventos en el localStorage del navegador sin servidor ni base de datos externa.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
